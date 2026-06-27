@@ -1,0 +1,2 @@
+# StreamSaver
+StreamSaver是一个在MacOS上专门用来保存各种直播视频音频流的工具，基于Python编写，欢迎提交issue，喜欢本项目就给个Star吧！
